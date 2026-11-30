@@ -27,6 +27,8 @@ NEW_FEATURE
 			NEW : always focused
 		Mac Version : Results : when not found
 			NEW : report "nothing found"
+		Mac Version : when a folder is not exist
+			NEW : report "the folder is not exist"
 
 
 ----------==========----------==========----------==========----------

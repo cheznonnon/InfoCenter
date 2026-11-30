@@ -25,6 +25,8 @@ zzz...
 
 Mac 版で結果がない時には "nothing found" と表示されるニャ
 
+Mac 版でフォルダがない時には "the folder is not exist" と表示されるニャ
+
 
 ◇バグフィクス
 
