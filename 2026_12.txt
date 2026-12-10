@@ -33,6 +33,13 @@ Change Log
 BUGFIX
 
 
+	Nonnon Marie
+		Enter2Save
+			OLD : crash
+			NEW : fixed
+			[x] : n_string_path_ext_add() causes
+
+
 NEW_FEATURE
 
 
@@ -51,6 +58,13 @@ BUGFIX
 NEW_FEATURE
 
 
+	Nekomimi Nina 2
+		Main Icon
+			NEW : re-tuned
+	Nonnon CatPad
+		Reset Font
+			OLD : menu-click
+			NEW : dialog will appear
 	hunyapiyo3 : Mac
 		Code Auditor
 			NEW : remove unused code
